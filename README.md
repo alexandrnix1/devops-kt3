@@ -44,3 +44,5 @@ git push -u origin develop
 ## Запуски CI
 
 Результаты проверок lint, test и build-and-push доступны на [вкладке Actions](https://github.com/alexandrnix1/devops-kt3/actions).
+
+Проверка обработки ошибки есть в [отдельном прогоне Actions](https://github.com/alexandrnix1/devops-kt3/actions/runs/46934524355). Задание test завершилось с ошибкой, build-and-push пропущен.
