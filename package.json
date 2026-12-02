@@ -1,0 +1,18 @@
+{
+  "name": "devops-kt3",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest --runInBand",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "eslint": "^9.39.0",
+    "jest": "^30.2.0",
+    "pg": "^8.16.0"
+  }
+}
