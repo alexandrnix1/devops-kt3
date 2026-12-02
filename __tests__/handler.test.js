@@ -16,7 +16,7 @@ async function handle(url) {
 test('root handler produces the greeting', async () => {
   const response = await handle('/');
   assert.equal(response.code, 200);
-  assert.equal(response.body, 'KT3 App');
+  assert.equal(response.body, 'WRONG');
 });
 test('health handler produces machine-readable readiness', async () => {
   const response = await handle('/health?probe=yes');
