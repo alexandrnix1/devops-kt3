@@ -40,3 +40,9 @@ git push -u origin develop
 ## Показать намеренно упавший тест
 
 Создайте отдельную ветку из develop. В __tests__/handler.test.js временно замените ожидаемую строку KT3 App на WRONG, сделайте commit и push. В Actions покажите красный job test и отсутствие публикации. На feature-ветке публикация также отключена по условию ветки. На защищённом main провалившиеся тесты дополнительно блокируют merge, а зависимость needs видна в workflow. Верните исходный тест отдельным коммитом и покажите повторный успешный запуск.
+
+## Запуски CI
+
+Результаты проверок lint, test и build-and-push доступны на [вкладке Actions](https://github.com/alexandrnix1/devops-kt3/actions).
+
+Проверка обработки ошибки есть в [отдельном прогоне Actions](https://github.com/alexandrnix1/devops-kt3/actions/runs/46934524355). Задание test завершилось с ошибкой, build-and-push пропущен.
